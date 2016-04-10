@@ -8,4 +8,5 @@ and focus on the people with colour blindness conditions.
 * Description:<br/>
 Do you have a colour blinding condition? "Colour me right" is a free Chrome extension that helps you customize the colours and luminosity of a web page, allowing you to fully enjoy your browser experience.
 
+Preliminary ideas are:
 ![](https://github.com/elenacreanga/HCI-helpER/blob/master/Documentation/Identity/LogoIdeas1.png)
