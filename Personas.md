@@ -1,1 +1,2 @@
 * [Primary Persona](http://htmlpreview.github.io/?https://github.com/elenacreanga/HCI-helpER/blob/master/Documentation/Personas/Primary/Primary%20Persona.htm)
+* [Secondary Persona](https://github.com/elenacreanga/HCI-helpER/blob/master/Documentation/Personas/Secondary/Secondary%20Persona.htm)
