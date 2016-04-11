@@ -1,1 +1,2 @@
-[Personas Primary + Secondary](http://students.info.uaic.ro/~elena.juncu/HCI/Personas%20Primary%20+%20Secondary.htm)
+* [Primary](https://github.com/elenacreanga/HCI-helpER/blob/master/Documentation/Personas/Primary/Primary%20Persona.htm)
+* [Secondary](https://github.com/elenacreanga/HCI-helpER/blob/master/Documentation/Personas/Primary/Secondary%20Persona.htm)
