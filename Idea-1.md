@@ -1,5 +1,7 @@
 ### Sketches<br/>
-![](https://raw.githubusercontent.com/elenacreanga/HCI-helpER/master/Documentation/OnPaper/1/Sketch1.jpg)
+![](https://github.com/elenacreanga/HCI-helpER/blob/master/Documentation/OnPaper/2/Sketch1.jpg?raw=true)
+![](https://github.com/elenacreanga/HCI-helpER/blob/master/Documentation/OnPaper/2/Sketch2.jpg?raw=true)
+![](https://github.com/elenacreanga/HCI-helpER/blob/master/Documentation/OnPaper/2/Sketch3.jpg?raw=true)
 ### Wireframes<br/>
 ![](https://raw.githubusercontent.com/elenacreanga/HCI-helpER/master/Documentation/1st%20Idea/01.Welcome.png)
 ![](https://raw.githubusercontent.com/elenacreanga/HCI-helpER/master/Documentation/1st%20Idea/02.TextSize.png)
