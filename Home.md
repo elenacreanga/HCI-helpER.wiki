@@ -12,6 +12,6 @@ The user is also able to login with Facebook, **save his settings and reuse** th
 [Ideas, concepts](https://github.com/elenacreanga/HCI-helpER/wiki/Ideas,-concepts)<br/>
 [QOC](https://github.com/elenacreanga/HCI-helpER/wiki/QOC)<br/>
 [Personas](https://github.com/elenacreanga/HCI-helpER/wiki/Personas)<br/>
-[Project identity and branding](https://github.com/elenacreanga/HCI-helpER/wiki/Project-identity-and-branding)
-[Usability testing] (https://github.com/elenacreanga/HCI-helpER/wiki/Usability-testing)
-[User guide] (https://github.com/elenacreanga/HCI-helpER/wiki/Project-identity-and-branding)
+[Project identity and branding](https://github.com/elenacreanga/HCI-helpER/wiki/Project-identity-and-branding)<br/>
+[Usability testing] (https://github.com/elenacreanga/HCI-helpER/wiki/Usability-testing)<br/>
+[User guide] (https://github.com/elenacreanga/HCI-helpER/wiki/User-guide)
