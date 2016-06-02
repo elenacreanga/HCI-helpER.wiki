@@ -14,4 +14,4 @@ The user is also able to login with Facebook, **save his settings and reuse** th
 [Personas](https://github.com/elenacreanga/HCI-helpER/wiki/Personas)<br/>
 [Project identity and branding](https://github.com/elenacreanga/HCI-helpER/wiki/Project-identity-and-branding)<br/>
 [Usability testing] (https://github.com/elenacreanga/HCI-helpER/wiki/Usability-testing)<br/>
-[User guide] (https://github.com/elenacreanga/HCI-helpER/wiki/User-guide)
+[User guide] (http://students.info.uaic.ro/~elena.juncu/HCI/User%20guide/ColourMeRight%20-%20user%20guide.html)
